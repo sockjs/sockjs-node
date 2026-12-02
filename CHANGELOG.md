@@ -6,6 +6,8 @@
   In practice this was confusing and not common.
   * `websocket` option is deprecated, but still respected. Please use       the new `transports` option.
   * Node.js `>= 18.0.0` is required.
+  * Require `faye-websocket` 0.12 / `websocket-driver` >= 0.8.1 for security fixes. Legacy draft-75/76 (Hixie)
+  WebSocket handshakes are now rejected by default; pass `faye_server_options: { allowDrafts: true }` to re-enable them.
 
 ## Other Fixes/Changes
   * Convert from coffeescript to ES6.
